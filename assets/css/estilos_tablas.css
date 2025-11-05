@@ -1,0 +1,85 @@
+/* REGLA AÑADIDA: Define el fondo de toda la página como verde oscuro */
+body {
+    background-color: #004d40; /* Verde oscuro formal */
+    /* Estas propiedades son importantes para la alineación del contenido */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal para centrar el contenido */
+.main-content-area {
+    width: 80%; /* Ancho de la zona de tablas */
+    margin: 40px auto; /* Centrar horizontalmente */
+    padding: 20px;
+    background-color: #ffffff; /* El área principal del contenido debe ser blanca para contrastar */
+    border-radius: 8px; /* Opcional: bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Sombra para que flote sobre el fondo oscuro */
+}
+
+h1 {
+    text-align: center;
+    color: #002D62; /* Color corporativo del ITT */
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* Estilo general para todas las tablas de datos */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff; /* Se mantiene en blanco para legibilidad */
+}
+
+.data-table th, .data-table td {
+    color: #333;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Encabezados de la tabla */
+.data-table thead th {
+    background-color: #005696; /* Azul secundario ITT */
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Filas alternas para mejor legibilidad */
+.data-table tbody tr:nth-child(even) {
+    background-color: #f4f4f4; /* Gris muy claro */
+}
+
+/* Estilo específico para las celdas de entrada (Inputs Editables) */
+.carga-academica-table input[type="number"] {
+    width: 100%;
+    padding: 5px;
+    border: none;
+    background-color: transparent;
+    text-align: center;
+    font-size: 1em;
+    box-sizing: border-box;
+    /* Resaltar el borde al enfocar */
+    transition: border 0.3s ease;
+}
+
+.carga-academica-table td:hover input[type="number"] {
+border: 1px solid #005696;
+}
+
+.nota-editable {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+}
+

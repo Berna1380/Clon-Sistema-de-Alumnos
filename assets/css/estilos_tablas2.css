@@ -1,0 +1,118 @@
+/* ================================================= */
+/* 1. Fondo de Página (Para un aspecto formal)        */
+/* ================================================= */
+
+/* Asegura que el body tenga el fondo verde oscuro formal */
+body {
+    background-color: #004d40; /* Verde oscuro formal */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* ================================================= */
+/* 2. Contenedor Principal (Para centrar y destacar) */
+/* ================================================= */
+
+.main-content-area {
+    width: 90%; /* Aumentamos el ancho para que quepa bien el contenido */
+    max-width: 1000px; /* Ancho máximo para que no se extienda demasiado en monitores grandes */
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff; /* Fondo blanco para el contenido principal */
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Sombra profesional */
+}
+
+/* ================================================= */
+/* 3. Títulos Institucionales                        */
+/* ================================================= */
+
+h1 {
+    text-align: left; /* Título principal alineado a la izquierda */
+    color: #002D62; /* Azul corporativo fuerte */
+    font-size: 2.2em;
+    border-bottom: 3px solid #004d40; /* Línea verde oscuro debajo del título */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #002D62;
+    font-size: 1.5em;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* ================================================= */
+/* 4. Bloque de Información del Alumno (Más formal) */
+/* ================================================= */
+
+.alumno-info-block {
+    width: 100%;
+    margin: 0 0 30px 0; /* Ajustamos el margen superior e inferior */
+    padding: 20px 25px;
+    background-color: #f0f7ff; /* Un azul muy claro, estilo "papel oficial" */
+    border: 1px solid #cceeff; /* Borde más sutil */
+    border-left: 6px solid #005696; /* Línea azul ITT para énfasis */
+    border-radius: 6px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.alumno-info-block p {
+    margin: 6px 0;
+    font-size: 1.1em;
+    color: #333;
+}
+
+.alumno-info-block strong {
+    color: #002D62; /* Campos importantes en azul oscuro */
+    font-weight: 600; /* Un poco más de peso */
+}
+
+
+/* ================================================= */
+/* 5. Estilos de Tabla (Consistentes)               */
+/* ================================================= */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border-radius: 5px; /* Bordes redondeados en la tabla */
+    overflow: hidden; /* Necesario para que el redondeado funcione con bordes */
+}
+
+.data-table th, .data-table td {
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0; /* Bordes más finos y sutiles */
+    text-align: left;
+    font-size: 0.95em;
+    color: #1a1a1a;
+}
+
+/* Encabezados de la tabla (Azul ITT) */
+.data-table thead th {
+    background-color: #005696; 
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Filas alternas */
+.data-table tbody tr:nth-child(even) {
+    background-color: #f7f7f7;
+}
+
+/* Centrar las calificaciones numéricas */
+.calificaciones-table td:not(:first-child) {
+    text-align: center;
+    font-weight: bold; /* Destacar el número */
+    color: #1a1a1a;
+}
